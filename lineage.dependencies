@@ -12,11 +12,11 @@
     "target_path": "hardware/xiaomi"
   },
   {
-    "repository": "Xiaomi-MT6896-OSS/android_kernel_xiaomi_mt6895",
+    "repository": "Xiaomi-MT6896-OSS/android_kernel_xiaomi_mt6895-7.3",
     "target_path": "kernel/xiaomi/mt6895"
   },
   {
-    "repository": "Xiaomi-MT6896-OSS/android_vendor_xiaomi_mt6895-common",
+    "repository": "Xiaomi-MT6896-OSS/android_vendor_xiaomi_mt6895-common-7.3",
     "target_path": "vendor/xiaomi/mt6895-common"
   },
   {
