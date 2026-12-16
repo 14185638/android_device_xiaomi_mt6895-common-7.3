@@ -1,0 +1,7 @@
+# Mali r54 loads its CSF firmware through the kernel firmware loader.
+allow kernel same_process_hal_file:system firmware_load;
+
+# The 7.3 kernel now loads the SCP/CCU/audio/connectivity firmware directly
+# through request_firmware().  Those files live in /vendor/firmware and are
+# labeled vendor_file in the stock vendor image.
+allow kernel vendor_file:system firmware_load;
