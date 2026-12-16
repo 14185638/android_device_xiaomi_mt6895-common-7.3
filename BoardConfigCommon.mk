@@ -80,7 +80,10 @@ TARGET_NO_BOOTLOADER := true
 TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_SOURCE := kernel/xiaomi/mt6895
-KERNEL_LTO := thin
+# The ACK 7.3 kernel enables the Rust Binder driver in gki_defconfig
+# (CONFIG_RUST + CONFIG_ANDROID_BINDER_IPC_RUST). CONFIG_RUST cannot be
+# enabled while LTO is on, so keep LTO disabled for the 7.3 kernel.
+KERNEL_LTO := none
 
 TARGET_KERNEL_DTB := \
     vendor/mediatek/mt6895.dtb
