@@ -307,8 +307,6 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.0.so
 vendor/lib/vendor.mediatek.hardware.pq@2.0.so
 vendor/lib64/mt6895/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so
 vendor/lib/mt6895/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
-vendor/lib64/libged.so
-vendor/lib/libged.so
 vendor/lib64/mt6895/libmtk_drvb.so;SYMLINK=vendor/lib64/libmtk_drvb.so
 vendor/lib/mt6895/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so
 vendor/lib64/libgralloc_extra.so
