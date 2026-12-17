@@ -1,0 +1,4 @@
+# Recovery unsets and remounts /cache after a factory reset.  The mountpoint
+# is relabeled cache_file after the first mount, while the platform recovery
+# policy only grants mounton on rootfs and tmpfs.
+allow recovery cache_file:dir mounton;
