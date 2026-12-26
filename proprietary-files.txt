@@ -1,11 +1,6 @@
-# Unpinned blobs from missi-user 15 AP3A.240905.015.A2 OS3.0.10.0.VMICNXM release-keys
-# Draft split list
-
-# Android hardware sensor bridge
+# Upgraded coupled libs from Xiaomi 13T OS3.0.302.0.WMFMIXM
 vendor/lib64/libsensorndkbridge.so
 vendor/lib/libsensorndkbridge.so
-
-# Audio
 vendor/lib64/libMtkSpeechEnh.so
 vendor/lib64/lib_iir.so
 vendor/lib64/lib_speech_enh.so
@@ -24,7 +19,7 @@ vendor/lib64/libaudiotoolkit_vendor.so
 vendor/lib64/libaurisysdemo.so
 vendor/lib64/libbessound_hd_mtk_vendor.so
 vendor/lib64/libblisrc32_vendor.so
-vendor/lib64/libbwc.so
+vendor/lib64/libbwc.so|0c8f742b2a6ad54c8e30c3f120727a896849583a
 vendor/lib64/libcvsd_mtk.so
 vendor/lib64/libfvaudio.so
 vendor/lib64/libmiresample.so
@@ -47,13 +42,9 @@ vendor/lib64/libvow_ap_test_nn.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@8.1.so
-
-# Audio (FX modules)
 vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib64/soundfx/libdynproc.so
 vendor/lib64/soundfx/libmisoundfx.so
-
-# Audio Hardware
 vendor/lib64/hw/android.hardware.audio@6.0-impl-mediatek.so
 vendor/lib64/hw/android.hardware.audio@7.0-impl-mediatek.so
 vendor/lib64/hw/android.hardware.audio@7.1-impl-mediatek.so
@@ -63,8 +54,6 @@ vendor/lib64/hw/audio.r_submix.mediatek.so;SYMLINK=vendor/lib64/hw/audio.r_submi
 vendor/lib64/libalsautils.so:vendor/lib64/libalsautils-v31.so;FIX_SONAME
 vendor/lib64/libmisound.so
 vendor/lib64/libmisoundcrossfade.so
-
-# Bluetooth
 vendor/etc/init/init.bt_drv.rc
 vendor/firmware/BT_FW.cfg
 vendor/firmware/soc7_0_ram_bt_1_1_hdr.bin
@@ -74,12 +63,8 @@ vendor/firmware/soc7_0_ram_bt_1b_1_hdr.bin
 vendor/firmware/soc7_0_ram_bt_1b_t_1_hdr.bin
 vendor/lib64/libbluetooth_mtk.so
 vendor/lib64/libbt-vendor.so
-
-# Bluetooth (A2DP)
 vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib64/libbluetooth_audio_session_mediatek.so
-
-# Connectivity
 vendor/bin/conninfra_loader
 vendor/etc/init/init.connfem.rc
 vendor/etc/init/init.conninfra.rc
@@ -89,17 +74,11 @@ vendor/firmware/soc7_0_ram_mcu_1_t_1_hdr.bin
 vendor/firmware/soc7_0_ram_mcu_1a_1_hdr.bin
 vendor/firmware/soc7_0_ram_mcu_1b_1_hdr.bin
 vendor/firmware/soc7_0_ram_mcu_1b_t_1_hdr.bin
-
-# DRM
 vendor/bin/hw/android.hardware.drm@1.4-service.widevine
 vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
 vendor/lib64/libwvhidl.so
 vendor/lib64/mediadrm/libwvdrmengine.so
-
-# Gatekeeper
-
-# GNSS
 vendor/bin/hw/android.hardware.gnss-service.mediatek
 vendor/bin/mnld
 vendor/bin/mtk_agpsd
@@ -119,8 +98,6 @@ vendor/lib64/mt6895/libDR.so;SYMLINK=vendor/lib64/libDR.so
 vendor/lib64/mt6895/libmnl.so:vendor/lib64/mt6895/libmnl_mtk.so;SYMLINK=vendor/lib64/libmnl_mtk.so;FIX_SONAME
 vendor/lib64/librpc.so
 vendor/lib64/libviagpsrpc.so
-
-# GNSS configs
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CBN.xml
@@ -139,20 +116,12 @@ vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM1.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml
 vendor/etc/gnss/agps_profiles_conf2.xml
-
-# Keymint
-
-# Keymint V3 NDK (from yuechu 15 AP3A.240905.015.A2 OS3.0.1.0.VMICNXM)
-
-# Media
 vendor/lib64/libMtkOmxCore.so
 vendor/lib64/libadpcmdec_mtk.so
 vendor/lib64/libalacdec_mtk.so
 vendor/lib64/libformatter.so:vendor/lib64/libformatter_mtk.so;FIX_SONAME
 vendor/lib64/libmp3dec_mtk.so
 vendor/lib64/libstagefrighthw.so
-
-# Media (C2)
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
 vendor/lib64/libcodec2_hidl@1.0.so:vendor/lib64/libcodec2_hidl@1.0-v31.so;FIX_SONAME
@@ -163,23 +132,15 @@ vendor/lib64/libcodec2_soft_common.so:vendor/lib64/libcodec2_soft_common-v31.so;
 vendor/lib64/libcodec2_vndk.so:vendor/lib64/libcodec2_vndk-v31.so;FIX_SONAME;DISABLE_CHECKELF
 vendor/lib64/libsfplugin_ccodec_utils.so:vendor/lib64/libsfplugin_ccodec_utils-v31.so;FIX_SONAME
 system/lib64/libstagefright_bufferqueue_helper.so:vendor/lib64/libstagefright_bufferqueue_helper-v35.so;FIX_SONAME
-vendor/lib64/libcodec2_mtk_c2store.so
-vendor/lib64/libcodec2_soft_mtk_alacdec.so
-vendor/lib64/libcodec2_soft_mtk_apedec.so
-vendor/lib64/libcodec2_soft_mtk_imaadpcmdec.so
-vendor/lib64/libcodec2_soft_mtk_mp3dec.so
-vendor/lib64/libcodec2_soft_mtk_msadpcmdec.so
 vendor/lib64/libcodec2_vpp_dump_mtk_yuv_plugin.so
 vendor/lib64/libcodec2_vpp_gc_plugin.so
-vendor/lib64/libcodec2_vpp_qt_plugin.so
-vendor/lib64/libcodec2_vpp_rs_plugin.so
-
-# Media (MMS)
+vendor/lib64/libcodec2_vpp_qt_plugin.so|88276a74abd0e750c5ad659b899839985d561db8
+vendor/lib64/libcodec2_vpp_rs_plugin.so|abc4f8d513c93830749bbbed0623d15377c59415
 vendor/bin/hw/vendor.mediatek.hardware.mms@1.6-service
 vendor/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc
-vendor/lib64/libJpgEncPipe.so
-vendor/lib64/libjpeg-alpha-oal_vendor.so
-vendor/lib64/libjpeg-alpha_vendor.so
+vendor/lib64/libJpgEncPipe.so|8222f1876af48142e56c79085c59eccd15f107af
+vendor/lib64/libjpeg-alpha-oal_vendor.so|9de2c98b33df7060cea4094afa3ce741a7a78d20
+vendor/lib64/libjpeg-alpha_vendor.so|0c793e55a8600596d5764ee418e250468c38e7f4
 vendor/lib64/hw/vendor.mediatek.hardware.mms@1.6-impl.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.1.so
@@ -188,30 +149,23 @@ vendor/lib64/vendor.mediatek.hardware.mms@1.3.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.4.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.5.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.6.so
-
-# Mtdservice
-
-# Neural networks
 vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk
 vendor/bin/hw/vendor.mediatek.hardware.mmagent@1.1-service
 vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc
 vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc
 vendor/etc/vintf/manifest/android.hardware.neuralnetworks-shim-service-mtk.xml
-vendor/etc/vintf/manifest/manifest_apuware_apusys.xml
-vendor/etc/vintf/manifest/manifest_apuware_hmp.xml
-vendor/etc/vintf/manifest/manifest_apuware_utils.xml
 vendor/etc/vintf/manifest/vendor.mediatek.hardware.neuropilot.agent@1.0-service.xml
 vendor/etc/nnapi_powerhal.json
 vendor/lib64/APUWareApusysServer.so
 vendor/lib64/APUWareHmpServer.so
 vendor/lib64/APUWareUtilsServer.so
 vendor/lib64/mt6895/libneuralnetworks_sl_driver_mtk_prebuilt.so;SYMLINK=vendor/lib64/libneuralnetworks_sl_driver_mtk_prebuilt.so
-vendor/lib64/mt6895/libneuron_adapter_mgvi.so;SYMLINK=vendor/lib64/libneuron_adapter_mgvi.so
-vendor/lib64/mt6895/libneuron_runtime.5.so;SYMLINK=vendor/lib64/libneuron_runtime.5.so
-vendor/lib64/mt6895/libneuron_wrapper.so;SYMLINK=vendor/lib64/libneuron_wrapper.so
-vendor/lib64/libapu_mdw.so
-vendor/lib64/libapu_mdw_batch.so
-vendor/lib64/libapusys.so
+vendor/lib64/mt6895/libneuron_adapter_mgvi.so;SYMLINK=vendor/lib64/libneuron_adapter_mgvi.so|a6645378d029dfc8041e9a0f11498aec5baa720c
+vendor/lib64/mt6895/libneuron_runtime.5.so;SYMLINK=vendor/lib64/libneuron_runtime.5.so|8a39fe8d7788afbf1f254777cd1c70fccecd5a7a
+vendor/lib64/mt6895/libneuron_wrapper.so;SYMLINK=vendor/lib64/libneuron_wrapper.so|ecb14aa3d8461f3063bd3081d4ae114549b9242b
+vendor/lib64/libapu_mdw.so|fed38a7bb5f1cbb5ca72be28fd22ecfc8b45b8ac
+vendor/lib64/libapu_mdw_batch.so|357be3e3dd804fe1443650f7fb235991372fe08c
+vendor/lib64/libapusys.so|56680be2edced9dbcd716e356ddcff1b8ededb57
 vendor/lib64/libapusys_edma.so
 vendor/lib64/libarmnn.so
 vendor/lib64/libarmnn_ndk.mtk.vndk.so
@@ -239,14 +193,12 @@ vendor/lib64/libnpagent_server.so
 vendor/lib64/vendor.mediatek.hardware.apuware.apusys@2.0.so
 vendor/lib64/vendor.mediatek.hardware.apuware.apusys@2.1.so
 vendor/lib64/vendor.mediatek.hardware.apuware.hmp@1.0.so
-vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so
+vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so|851952ff0901e6657566a5feb51473f027ff0d28
 vendor/lib64/vendor.mediatek.hardware.mmagent@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mmagent@1.1.so
 vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.0.so
 vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.1.so
 vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.2.so
-
-# NVRAM
 vendor/bin/hw/vendor.mediatek.hardware.nvram@1.1-service
 vendor/bin/nvram_daemon
 vendor/etc/init/nvram_daemon.rc
@@ -260,30 +212,20 @@ vendor/lib64/libnvram_sec.so
 vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so
-
-# Power
-vendor/lib64/vendor.mediatek.hardware.power@1.1.so
-vendor/lib64/vendor.mediatek.hardware.power@2.0.so
-
-# Public libraries
+vendor/lib64/vendor.mediatek.hardware.power@1.1.so|c58d697dbabdaa7491185303292ed5a712c78e43
+vendor/lib64/vendor.mediatek.hardware.power@2.0.so|988c92b9952f6634c6a11387093bc185b14d8c83
 vendor/etc/public.libraries.txt
-
-# Sensors
 vendor/etc/elliptic_sensor.xml
 vendor/firmware/remoteproc_scp
 vendor/lib64/hw/sensors.mediatek.V2.0.so;SYMLINK=vendor/lib64/hw/sensors.mt6895.so
 vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so
-vendor/lib64/libhfmanager.so
+vendor/lib64/libhfmanager.so|c1d4f32de10e695be40848c47996e178c5036d10
 vendor/lib64/libhfmanagerwrapper.so
 vendor/lib64/libksensor.so
 vendor/lib64/sensors.touch.detect.so
-
-# Sensors configs
 vendor/etc/sensors/hals.conf
 vendor/etc/sensors/lightSensorCali.json
 vendor/etc/sensors/lightSensorConfig.json
-
-# Tether Offload
 vendor/bin/hw/tetheroffloadservice
 vendor/bin/netdagent
 vendor/etc/init/netdagent.rc
@@ -291,26 +233,16 @@ vendor/etc/init/tetheroffloadservice.rc
 vendor/lib64/libforkexecwrap.so
 vendor/lib64/libifcutils_mtk.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
-
-# Thermal (Xiaomi)
 vendor/bin/mi_thermald
 vendor/lib64/hw/thermal_hal.so
-
-# Thermal configs
-# SoC/misc deps pulled into common (cross-tree linkage)
-# Display/PQ stack deps (linked from dpframework in common)
-vendor/lib64/mt6895/libaiselector.so;SYMLINK=vendor/lib64/libaiselector.so
-vendor/lib/mt6895/libaiselector.so;SYMLINK=vendor/lib/libaiselector.so
-vendor/lib64/mt6895/libpq_prot.so;SYMLINK=vendor/lib64/libpq_prot.so
-vendor/lib/mt6895/libpq_prot.so;SYMLINK=vendor/lib/libpq_prot.so
-vendor/lib64/vendor.mediatek.hardware.pq@2.0.so
-vendor/lib/vendor.mediatek.hardware.pq@2.0.so
-vendor/lib64/mt6895/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so
-vendor/lib/mt6895/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
-vendor/lib64/mt6895/libmtk_drvb.so;SYMLINK=vendor/lib64/libmtk_drvb.so
-vendor/lib/mt6895/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so
-vendor/lib64/libgralloc_extra.so
-vendor/lib/libgralloc_extra.so
+vendor/lib64/mt6895/libaiselector.so;SYMLINK=vendor/lib64/libaiselector.so|79af5781c10851ccff701b89ff19ee3af9616b05
+vendor/lib/mt6895/libaiselector.so;SYMLINK=vendor/lib/libaiselector.so|f5d3be88825d0c77ed16cfd098c4c3b23eabd537
+vendor/lib64/mt6895/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so|fc35f7ed46d1947e81f8ec686a97540e5d01343d
+vendor/lib/mt6895/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so|b84c993b87ae01a751fd14900c17101d7a6fd5e7
+vendor/lib64/mt6895/libmtk_drvb.so;SYMLINK=vendor/lib64/libmtk_drvb.so|7299717e8b0237a3b845c085723256d54065f164
+vendor/lib/mt6895/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so|41fcb23fa2865410159b9f5c044836f10cd3fbd4
+vendor/lib64/libgralloc_extra.so|5fa21430923be887d77bc960161a588a1b89d385
+vendor/lib/libgralloc_extra.so|1b184c21f26ce47ecb41ce49a82e696d15308c7c
 vendor/lib64/libccci_util.so
 vendor/lib/libccci_util.so
 vendor/etc/thermal/disable_skin_control.conf
@@ -346,20 +278,12 @@ vendor/etc/thermal-tgame.conf
 vendor/etc/thermal-video.conf
 vendor/etc/thermal-videochat.conf
 vendor/etc/thermald-devices.conf
-
-# Trusted Execution Environment (TEE)
-
-# USB
 vendor/bin/hw/android.hardware.usb@1.2-service-mediatekv2
 vendor/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc
 vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
-
-# Wi-Fi
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/wifi/passpointProfile.conf
 vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
-
-# Wi-Fi (Firmware)
 vendor/firmware/wifi.cfg
 vendor/firmware/WIFI_RAM_CODE_soc7_0_1b_1.bin
 vendor/firmware/WIFI_RAM_CODE_soc7_0_1b_t_1.bin
@@ -367,8 +291,6 @@ vendor/firmware/WIFI_RAM_CODE_soc7_0_1c_1.bin
 vendor/firmware/soc7_0_ram_wmmcu_1b_1_hdr.bin
 vendor/firmware/soc7_0_ram_wmmcu_1b_t_1_hdr.bin
 vendor/firmware/soc7_0_ram_wmmcu_1c_1_hdr.bin
-
-# Additional 32-bit blobs
 vendor/lib/hw/audio.primary.mediatek.so
 vendor/lib/hw/audio.r_submix.mediatek.so
 vendor/lib/hw/android.hardware.audio@6.0-impl-mediatek.so
@@ -386,9 +308,9 @@ vendor/lib/lib_iir.so
 vendor/lib/lib_speech_enh.so
 vendor/lib/libadpcmdec_mtk.so
 vendor/lib/libalacdec_mtk.so
-vendor/lib/libapu_mdw.so
-vendor/lib/libapu_mdw_batch.so
-vendor/lib/libapusys.so
+vendor/lib/libapu_mdw.so|d85636e34aad55c95b11e740293bc245441a7ef9
+vendor/lib/libapu_mdw_batch.so|168f13602f135dbe3f464914ec3ea470b6082040
+vendor/lib/libapusys.so|999451f5367c39badc45dc856d1c2a6e61fc5a67
 vendor/lib/libapusys_edma.so
 vendor/lib/libarmnn.so
 vendor/lib/libarmnn_ndk.mtk.vndk.so
@@ -409,19 +331,13 @@ vendor/lib/libbessound_hd_mtk_vendor.so
 vendor/lib/libblisrc32_vendor.so
 vendor/lib/libbluetooth_mtk.so
 vendor/lib/libbt-vendor.so
-vendor/lib/libbwc.so
+vendor/lib/libbwc.so|2c4fe8e28a461cd7ca353900b398c7b156d0b9af
 vendor/lib/libcmdl.so
 vendor/lib/libcmdl_ndk.mtk.vndk.so
-vendor/lib/libcodec2_mtk_c2store.so
-vendor/lib/libcodec2_soft_mtk_alacdec.so
-vendor/lib/libcodec2_soft_mtk_apedec.so
-vendor/lib/libcodec2_soft_mtk_imaadpcmdec.so
-vendor/lib/libcodec2_soft_mtk_mp3dec.so
-vendor/lib/libcodec2_soft_mtk_msadpcmdec.so
 vendor/lib/libcodec2_vpp_dump_mtk_yuv_plugin.so
 vendor/lib/libcodec2_vpp_gc_plugin.so
-vendor/lib/libcodec2_vpp_qt_plugin.so
-vendor/lib/libcodec2_vpp_rs_plugin.so
+vendor/lib/libcodec2_vpp_qt_plugin.so|6e0771ce7b75f14f19c512ccc1cfa3049397c0b2
+vendor/lib/libcodec2_vpp_rs_plugin.so|6f3bb87fbc411182c66000e05c4ff98446326fbd
 vendor/lib/libconnfem.so
 vendor/lib/libcustom_nvram.so
 vendor/lib/libcvsd_mtk.so
@@ -477,12 +393,12 @@ vendor/lib/libwvhidl.so
 vendor/lib/libxlog.so
 vendor/lib/mediadrm/libwvdrmengine.so
 vendor/lib/mt6895/libneuralnetworks_sl_driver_mtk_prebuilt.so
-vendor/lib/mt6895/libneuron_adapter_mgvi.so
+vendor/lib/mt6895/libneuron_adapter_mgvi.so|e764d5c60a31d7408e79d6b54303967e24347854
 vendor/lib/sensors.touch.detect.so
 vendor/lib/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib/soundfx/libdynproc.so
 vendor/lib/soundfx/libmisoundfx.so
-vendor/lib/vendor.mediatek.hardware.apuware.utils@2.0.so
+vendor/lib/vendor.mediatek.hardware.apuware.utils@2.0.so|9dbed07dfd0136635eb395e7b8a019a7a27fa9ee
 vendor/lib/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib/vendor.mediatek.hardware.audio@8.1.so
@@ -501,5 +417,4 @@ vendor/lib/vendor.mediatek.hardware.neuropilot.agent@1.1.so
 vendor/lib/vendor.mediatek.hardware.neuropilot.agent@1.2.so
 vendor/lib/vendor.mediatek.hardware.nvram@1.0.so
 vendor/lib/vendor.mediatek.hardware.nvram@1.1.so
-# Keymint V3 NDK compat lib (fixup target for all mt6895 devices)
 system/lib64/android.hardware.security.keymint-V3-ndk.so:vendor/lib64/android.hardware.security.keymint-V3-ndk-v34.so;FIX_SONAME
