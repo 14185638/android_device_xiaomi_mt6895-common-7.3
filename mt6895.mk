@@ -161,8 +161,12 @@ PRODUCT_PACKAGES += \
     init.insmod.mt6895.cfg
 
 # Media
-PRODUCT_COPY_FILES += \
+MTK_MEDIA_CONFIG_COPY_FILES := \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/media,$(TARGET_COPY_OUT_VENDOR)/etc)
+ifeq ($(PEARL_MEDIA_PROFILES_OVERRIDE),true)
+MTK_MEDIA_CONFIG_COPY_FILES := $(filter-out %/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml,$(MTK_MEDIA_CONFIG_COPY_FILES))
+endif
+PRODUCT_COPY_FILES += $(MTK_MEDIA_CONFIG_COPY_FILES)
 
 # Overlays
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
