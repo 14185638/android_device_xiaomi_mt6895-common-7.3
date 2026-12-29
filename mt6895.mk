@@ -97,9 +97,7 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.mediatek \
     android.hardware.boot-service.mediatek_recovery
 
-# Bluetooth
-PRODUCT_PACKAGES += \
-    android.hardware.bluetooth-service.mediatek
+# Bluetooth (provided by 13T OS3.0.302.0 prebuilt in vendor/xiaomi/pearl)
 
 # Dexpreopt
 WITH_DEXPREOPT_DEBUG_INFO := false
@@ -275,8 +273,11 @@ PRODUCT_PACKAGES += \
     fstab.mt6895.vendor_ramdisk \
     fstab.zram \
     init.batterysecret.rc \
+    init.connfem.rc \
     init.connectivity.rc \
+    init.conninfra.rc \
     init.fingerprint.rc \
+    init.fmradio_drv.rc \
     init.mi_thermald.rc \
     init.modem.rc \
     init.mt6895.rc \
@@ -284,6 +285,7 @@ PRODUCT_PACKAGES += \
     init.mt6895.usb.rc \
     init.mtkgki.rc \
     init.sensor_2_0.rc \
+    init.wlan_drv.rc \
     ueventd.mt6895.rc
 
 PRODUCT_COPY_FILES += \
@@ -308,7 +310,6 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    android.hardware.sensors@2.0-subhal-impl-1.0 \
     android.hardware.sensors-service.xiaomi-multihal
 
 PRODUCT_PACKAGES += \
@@ -354,12 +355,11 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     hostapd \
     lib_driver_cmd_mt66xx \
-    libwifi-hal-wrapper \
     wlan_assistant \
     android.hardware.wifi-service
 
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
+    $(LOCAL_PATH)/configs/wifi/vendor_hals/libwifi-hal-mtk.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/vendor_hals/libwifi-hal-mtk.xml
 
 # Thermal
 PRODUCT_PACKAGES += \

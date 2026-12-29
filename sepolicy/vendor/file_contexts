@@ -166,7 +166,7 @@
 # Sensors
 /vendor/bin/hw/android\.hardware\.sensors-service\.xiaomi-multihal u:object_r:hal_sensors_default_exec:s0
 /sys/bus/iio/devices u:object_r:sysfs_tp_virtual_prox:s0
-/sys/devices/platform/us_prox.0/iio:device4(/.*)? u:object_r:sysfs_tp_virtual_prox:s0
+/sys/devices/platform/us_prox\.0/iio:device[0-9]+(/.*)? u:object_r:sysfs_tp_virtual_prox:s0
 /sys/devices/virtual/touch/touch_dev/ear_sensor u:object_r:sysfs_tp_virtual_prox:s0
 /sys/devices/virtual/touch/touch_dev/palm_sensor u:object_r:sysfs_tp_virtual_prox:s0
 /sys/devices/virtual/touch/touch_dev/hold_sensor u:object_r:sysfs_tp_virtual_prox:s0
@@ -181,6 +181,12 @@
 
 # Tidaservice
 /vendor/bin/tidad_mitee@1\.2 u:object_r:hal_tidaservice_default_exec:s0
+
+# Bluetooth
+/vendor/bin/hw/android\.hardware\.bluetooth-service-mediatek u:object_r:mtk_hal_bluetooth_exec:s0
+
+# GNSS
+/vendor/bin/hw/vendor\.mediatek\.hardware\.gnss-service u:object_r:hal_gnss_default_exec:s0
 
 # Thermal
 /vendor/bin/mi_thermald u:object_r:vendor_mi_thermald_exec:s0

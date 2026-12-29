@@ -40,6 +40,10 @@ TARGET_2ND_CPU_ABI := armeabi-v7a
 TARGET_2ND_CPU_ABI2 := armeabi
 TARGET_2ND_CPU_VARIANT := cortex-a55
 
+# Graphics: Mali r54 provides Vulkan 1.3, so let HWUI use its Vulkan (SkiaVK)
+# pipeline. This also sets ro.hwui.use_vulkan=true in the vendor build.prop.
+TARGET_USES_VULKAN := true
+
 # Keep the vendor audio HAL service 64-bit while supporting 32-bit apps.
 SOONG_CONFIG_NAMESPACES += android_hardware_audio
 SOONG_CONFIG_android_hardware_audio += run_64bit
