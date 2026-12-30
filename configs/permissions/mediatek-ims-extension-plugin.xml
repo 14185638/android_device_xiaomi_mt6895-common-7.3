@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <library
+        name="mediatek-ims-extension-plugin"
+        file="/system_ext/framework/mediatek-ims-extension-plugin.jar" />
+</permissions>
