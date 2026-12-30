@@ -54,39 +54,48 @@ PRODUCT_PACKAGES += \
     create_pl_dev.recovery
 
 # Audio
-PRODUCT_PACKAGES += \
-    android.hardware.audio@7.1-impl \
-    android.hardware.audio.effect@7.0-impl \
-    android.hardware.soundtrigger@2.3-impl \
-    android.hardware.audio.service.mediatek
-
-PRODUCT_PACKAGES += \
-    audio.primary.default \
-    audio.bluetooth.default \
-    audio.r_submix.default \
-    audio.usb.default \
-    android.hardware.bluetooth.audio-impl-mediatek-hidl
-
+# The AIDL audio HAL, MTK audio processing libraries and AIDL soundfx live in
+# vendor/xiaomi/pearl. PEARL's TFA9874 SmartPA configs/libs and ultrasound
+# audio_device.xml remain in vendor/xiaomi/pearl.
 PRODUCT_PACKAGES += \
     MtkInCallService
 
+# AOSP AIDL sound effects. The vendor effect HAL loads them from
+# /vendor/lib64/soundfx. MTK-specific effect extensions come from Aristotle
+# in vendor/xiaomi/pearl.
 PRODUCT_PACKAGES += \
-    libaudiopreprocessing \
-    libbundlewrapper \
-    libdownmix \
-    libdynproc \
-    libeffectproxy \
-    libhapticgenerator \
-    libldnhncr \
-    libreverbwrapper \
-    libvisualizer
+    libaecsw \
+    libagc1sw \
+    libagc2sw \
+    libbassboostsw \
+    libbundleaidl \
+    libdownmixaidl \
+    libdynamicsprocessingaidl \
+    libenvreverbsw \
+    libequalizersw \
+    libextensioneffect \
+    libhapticgeneratoraidl \
+    libloudnessenhanceraidl \
+    libnssw \
+    libpreprocessingaidl \
+    libpresetreverbsw \
+    libreverbaidl \
+    libvirtualizersw \
+    libvisualizeraidl \
+    libvolumesw
+
+# Generic AOSP audio HAL modules. The device-specific AIDL audio core HAL is
+# provided by the Aristotle stack; these are its standard r_submix/usb/
+# bluetooth/default companions.
+PRODUCT_PACKAGES += \
+    audio.bluetooth.default \
+    audio.primary.default \
+    audio.r_submix.default \
+    audio.usb.default \
+    audio_policy.stub
 
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/audio/,$(TARGET_COPY_OUT_VENDOR)/etc)
-
-PRODUCT_COPY_FILES += \
-    frameworks/av/services/audiopolicy/config/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml \
-    frameworks/av/services/audiopolicy/config/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml
+    frameworks/av/services/audiopolicy/config/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml
 
 $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
 
@@ -138,6 +147,8 @@ PRODUCT_PACKAGES += \
     IFAAService
 
 # IMS
+$(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
+$(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
 $(call inherit-product, vendor/mediatek/ims/ims.mk)
 
 # Light
